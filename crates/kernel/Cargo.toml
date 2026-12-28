@@ -1,0 +1,16 @@
+[package]
+name = "chronocap-kernel"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "chronocap_kernel"
+path = "src/lib.rs"
+
+[[bin]]
+name = "chronocap-kernel"
+path = "src/main.rs"
+
+[dependencies]
+chronocap-abi = { path = "../abi" }
+chronocap-tcb = { path = "../tcb" }

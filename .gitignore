@@ -1,0 +1,13 @@
+# Cargo build directories
+**/target/
+
+# Generated build artifacts (reproduced by ./build.sh)
+/dist/
+/crates/kernel/initfs.bin
+/crates/chronocap-cli/kernel.elf
+/crates/chronocap-cli/apps/
+
+# Recorded deterministic traces & Python bytecode
+*.trace
+**/__pycache__/
+*.pyc

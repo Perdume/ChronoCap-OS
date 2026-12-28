@@ -1,0 +1,7 @@
+[package]
+name = "chronocap-userlib"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chronocap-abi = { path = "../abi" }

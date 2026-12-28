@@ -1,0 +1,12 @@
+[package]
+name = "chronocap-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "chronocap"
+path = "src/main.rs"
+
+[dependencies]
+chronocap-abi = { path = "../abi" }
+chronocap-machine = { path = "../machine" }
